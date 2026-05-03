@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294357885199",
+    "project_id": "laempanaestaaquiapp",
+    "storage_bucket": "laempanaestaaquiapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294357885199:android:37106590b6a856a577de7a",
+        "android_client_info": {
+          "package_name": "com.example.la_empana_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlJcWAflriUJHPP54AIFXux6Fprn6Gjnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
